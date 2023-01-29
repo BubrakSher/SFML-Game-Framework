@@ -10,7 +10,6 @@ sfml_framework
 *.filters
 *.user
 *.vs
-.vscode
 Debug/
 Release/
 
@@ -22,3 +21,5 @@ Release/
 *.srctrlbm
 
 GAME_NAME/
+config.bat
+node_modules
